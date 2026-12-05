@@ -38,7 +38,7 @@ content = st.text_input('시의 주제를 제시해주세요')
 
 if st.button("시 작성 요청하기"):
     with st.spinner("시 작성 중 ..."):
-        result = chat_model.invoke(content + "에 대한 시를 써줘")
+        result = chat_model.invoke(content + "에 대해 설명해줘")
         st.write(result.content)
 
 
